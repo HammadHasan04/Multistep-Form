@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>personal details</title>
+</head>
+<body>
+    <table>
+        <tr>
+            <th style=" background-color: #54b70d; height: 40px;" >Step 1: Account</th>
+            <th style=" background-color: #2596be" >Step 2: Personal Details</th>
+            <th style=" background-color: #899da4" >Step 3: Your Review</th>
+        </tr>
+    </table>
+    <form action="./review.html">
+        <fieldset style="width: 600px;">
+            <legend><b>Personal details</b></legend>
+            <label for="">First name:</label>
+            <br>
+            <input type="text" placeholder="Enter First name" style="width: 700px;" required>
+            <br>
+            <br>
+            <label for="">Last name:</label>
+            <br>
+            <input type="text" placeholder="Enter Last name" style="width: 700px;" required>
+            <br>
+            <br>
+            <label for="cnic">Enter CNIC:</label><br>
+
+  <input type="text" name="cnic_part1" maxlength="5" size="5" style="width: 60px; border: 2px solid;" placeholder="12345"  required> -
+  <input type="text" name="cnic_part2" maxlength="7" size="7" style="width: 80px;" placeholder="1234567" required> -
+  <input type="text" name="cnic_part3" maxlength="1" size="1" style="width: 20px;" placeholder="1" required>
+
+            <br>
+            <br>
+        <label for="">Enter social link:</label>
+        <br>
+        <input type="url" name="socialid" id="" placeholder="Enter facebook/linkedin link" style="width: 700px;" required>
+        <br>
+        <br>
+            <a href="./account.html"><img src="./back.jpg" alt="" style="height: 70px;"></a>
+            <input type="image" src="./next.jpg" alt="" style="height: 70px;">
+
+
+        </fieldset>
+    </form>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your review</title>
+</head>
+<body>
+    <table>
+        <tr>
+            <th style=" background-color: #54b70d; height: 40px;" >Step 1: Account</th>
+            <th style=" background-color: #54b70d" >Step 2: Personal Details</th>
+            <th style=" background-color:  #2596be" >Step 3: Your Review</th>
+        </tr>
+    </table>
+    <form action="./index.html">
+        <fieldset style="width: 600px;">
+            <legend><b>Your Review</b></legend>
+            <label for="">How did you hear about us:</label>
+
+            <select name="platform" id="" required>
+                <option value="instagram">instagram</option>
+                <option value="facebook">facebook</option>
+                <option value="other">other</option>
+            </select>
+            <br>
+            <br>
+            <label for="">Would you visit again:</label>
+            <br>
+            <input type="radio" name="visit" id="" value="yes" required>Yes
+            <input type="radio" name="visit" id="" value="No" required>No
+            <input type="radio" name="visit" id="" value="Maybe" required>Maybe
+            <br>
+            <br>
+            <label for="">Comments:</label>
+            <br>
+            <textarea name="Comments" id="" placeholder="Enter comments here.." required></textarea>
+            <br>
+            <br>
+        <label for="">Documents:</label>
+        <br>
+        <input type="file" name="Documents" id="" required>
+        <br>
+        <br>
+        <input type="checkbox" name="signup">Sign me up for email updates
+        <br>
+        <br>
+            <a href="./account.html"><img src="./back.jpg" alt="" style="height: 70px;"></a>
+            <input type="image" src="./next.jpg" alt="" style="height: 70px;">
+
+
+        </fieldset>
+    </form>
+</body>
+</html>
